@@ -17,6 +17,7 @@ let wallpapers = [
     ["https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600", "https://www.pinterest.com/pin/774759942192758687/"],
 ];
 
+
 let gallery = document.getElementById("gallery");
 
 wallpapers.forEach(function(item) {
